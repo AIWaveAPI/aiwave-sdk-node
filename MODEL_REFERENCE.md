@@ -1,11 +1,14 @@
 # AIWave Model Reference
 
-**Auto-generated from the live public endpoint. Do not edit by hand.**
+**Auto-generated from the site's published full catalog. Do not edit by hand.**
 
-- Generated: 2026-11-20 15:42 UTC
-- Source: `https://aiwave.live/api/pricing` (public, no key required)
-- Pricing version: `a42d372ccf0b5dd1…`
-- Models listed on public rate card: **91**
+- Generated: 2026-11-29 05:07 UTC
+- Source: `https://aiwave.live/llms.txt` (full on-sale catalog, all account groups)
+- Models on sale: **91**
+
+The public rate card at `/api/pricing` is account-group filtered; an
+anonymous visitor sees only the default-group subset of this list. This
+table lists every on-sale model ID across all groups.
 
 Regenerate with:
 
@@ -15,7 +18,7 @@ python3 scripts/gen_model_reference.py
 
 Dated USD rates per model: https://aiwave.live/pricing
 Live availability: https://aiwave.live/models
-Request shape is not encoded in the pricing endpoint; check the model-specific docs before calling an API.
+Request shape is not encoded in the catalog; check the model-specific docs before calling an API.
 
 ---
 
@@ -173,5 +176,4 @@ Request shape is not encoded in the pricing endpoint; check the model-specific d
 ---
 
 This table lists model IDs only. Rates change as vendors update
-pricing — always confirm current numbers at https://aiwave.live/pricing
-or via the endpoint above.
+pricing — always confirm current numbers at https://aiwave.live/pricing.
