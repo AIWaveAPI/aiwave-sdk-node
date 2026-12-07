@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Model reference now reflects the anonymous public rate card (62 IDs); paid-tier video and coding-team routes are noted separately.
+
 ## v0.2.2 (2026-11-13)
 
 - Stop video polling near its requested timeout instead of sleeping a full interval past the deadline; use a monotonic clock for elapsed time.

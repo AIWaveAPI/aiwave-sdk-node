@@ -66,6 +66,7 @@ def render(models: list, pricing_version: str) -> str:
         f"- Source: `{ENDPOINT}` (public, no key required)",
         f"- Pricing version: `{version[:16]}…`",
         f"- Models listed on public rate card: **{len(models)}**",
+        "- Paid-tier routes (video, Claude coding-team, GPT coding-team) are not on the anonymous public rate card; see https://aiwave.live/models for availability.",
         "",
         "Regenerate with:",
         "",

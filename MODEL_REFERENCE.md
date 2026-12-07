@@ -2,10 +2,11 @@
 
 **Auto-generated from the live public endpoint. Do not edit by hand.**
 
-- Generated: 2026-11-20 15:42 UTC
+- Generated: 2026-12-07 01:14 UTC
 - Source: `https://aiwave.live/api/pricing` (public, no key required)
 - Pricing version: `a42d372ccf0b5dd1…`
-- Models listed on public rate card: **91**
+- Models listed on public rate card: **62**
+- Paid-tier routes (video, Claude coding-team, GPT coding-team) are not on the anonymous public rate card; see https://aiwave.live/models for availability.
 
 Regenerate with:
 
@@ -28,6 +29,7 @@ Request shape is not encoded in the pricing endpoint; check the model-specific d
 | `deepseek-v4-pro` |
 | `deepseek-v4.1-flash` |
 | `deepseek-v4.1-flash-1017` |
+| `deepseek-v4.1-flash-1017-free` |
 
 ## GLM (Zhipu)
 
@@ -43,6 +45,8 @@ Request shape is not encoded in the pricing endpoint; check the model-specific d
 | `glm-5.2` |
 | `glm-5.3` |
 | `glm-5.3-flash` |
+| `glm-5.3-flash-free` |
+| `glm-5.3-free` |
 
 ## Kimi (Moonshot)
 
@@ -92,10 +96,6 @@ Request shape is not encoded in the pricing endpoint; check the model-specific d
 | `doubao-seed-2-0-mini-260428` |
 | `doubao-seed-2-1-pro-260628` |
 | `doubao-seed-evolving` |
-| `doubao-seedance-2-0-260128` |
-| `doubao-seedance-2-0-fast-260128` |
-| `doubao-seedance-2-0-mini-260615` |
-| `doubao-seedance-2-5-260628` |
 
 ## StepFun
 
@@ -115,60 +115,22 @@ Request shape is not encoded in the pricing endpoint; check the model-specific d
 
 | Model ID |
 |----------|
-| `MiniMax-Hailuo-02` |
-| `MiniMax-Hailuo-2.3` |
-| `MiniMax-Hailuo-2.3-Fast` |
 | `MiniMax-M3` |
-
-## Video — Kling (Kuaishou)
-
-| Model ID |
-|----------|
-| `kling-v2-6` |
-| `kling-v3` |
-| `kling-v3-omni` |
-| `kling-video-o1` |
-
-## Video — Wan (Alibaba)
-
-| Model ID |
-|----------|
-| `wan3.0-video` |
-| `wan3.0-video-prime` |
-
-## Claude (coding-team)
-
-| Model ID |
-|----------|
-| `claude-fable-5-1-coding-team` |
-| `claude-fable-5-coding-team` |
-| `claude-opus-4-6-coding-team` |
-| `claude-opus-4-7-coding-team` |
-| `claude-opus-4-8-coding-team` |
-| `claude-opus-5-5-coding-team` |
-| `claude-opus-5-coding-team` |
-| `claude-sonnet-4-6-coding-team` |
-| `claude-sonnet-5-coding-team` |
 
 ## International
 
 | Model ID |
 |----------|
 | `cohere/north-mini-code:free` |
-| `gpt-5.6-luna-coding-team` |
-| `gpt-5.6-sol-coding-team` |
-| `gpt-5.6-terra-coding-team` |
-| `gpt-6-astra-coding-team` |
-| `gpt-6-luna-coding-team` |
-| `gpt-6-sol-coding-team` |
-| `gpt-image-2-visual-team` |
-| `gpt-image-2.5-flare-visual-team` |
-| `gpt-image-2.5-sunburst-visual-team` |
-| `happyhorse-1.0-t2v` |
-| `happyhorse-1.1-t2v` |
 | `inclusionai/ling-3.0-flash-sante:free` |
 | `nvidia/nemotron-3-super-120b-a12b:free` |
 | `nvidia/nemotron-3.5-content-safety:free` |
+
+## Other
+
+| Model ID |
+|----------|
+| `hon/glm-5.3` |
 
 ---
 
