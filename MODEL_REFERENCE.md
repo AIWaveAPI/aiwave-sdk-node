@@ -2,10 +2,10 @@
 
 **Auto-generated from the live public endpoint. Do not edit by hand.**
 
-- Generated: 2026-12-18 16:23 UTC
+- Generated: 2026-12-07 01:14 UTC
 - Source: `https://aiwave.live/api/pricing` (public, no key required)
 - Pricing version: `a42d372ccf0b5dd1…`
-- Models listed on public rate card: **59**
+- Models listed on public rate card: **62**
 - Paid-tier routes (video, Claude coding-team, GPT coding-team) are not on the anonymous public rate card; see https://aiwave.live/models for availability.
 
 Regenerate with:
@@ -29,6 +29,7 @@ Request shape is not encoded in the pricing endpoint; check the model-specific d
 | `deepseek-v4-pro` |
 | `deepseek-v4.1-flash` |
 | `deepseek-v4.1-flash-1017` |
+| `deepseek-v4.1-flash-1017-free` |
 
 ## GLM (Zhipu)
 
@@ -44,6 +45,8 @@ Request shape is not encoded in the pricing endpoint; check the model-specific d
 | `glm-5.2` |
 | `glm-5.3` |
 | `glm-5.3-flash` |
+| `glm-5.3-flash-free` |
+| `glm-5.3-free` |
 
 ## Kimi (Moonshot)
 
