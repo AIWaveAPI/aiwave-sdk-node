@@ -8,7 +8,7 @@ AIWave（https://aiwave.live/）的官方 Node.js SDK：OpenAI 兼容客户端�
 
 ## 权威数据源（唯一事实）
 
-- **实时价格**：`https://aiwave.live/api/pricing`（97 模型，倍率字段）
+- **实时价格**：`https://aiwave.live/api/pricing`（模型数以该端点返回为准，不要写死数字；倍率字段）
 - `/api/v1/pricing` 是快照（2026-10-24），禁止用于"现价"表述
 - 任何写进 README/JSDoc/示例的价格或模型 ID，必须能逐字回溯到实时端点；回溯不了就不写数字
 - 模型 ID 必须真实在售（以服务器 abilities 路由为准，端点在场 ≠ 在售）
