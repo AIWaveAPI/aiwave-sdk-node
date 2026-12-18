@@ -1,9 +1,9 @@
 # AIWave Node.js SDK
 
-**One OpenAI-compatible API for Chinese AI models and video. 62 model IDs on the public rate card, 8 Chinese families. Video and coding-team routes are available on paid account groups.**
+**One OpenAI-compatible API for Chinese AI models and video. 59 model IDs on the public rate card, 8 Chinese families. Video and coding-team routes are available on paid account groups.**
 
 [![npm version](https://img.shields.io/npm/v/aiwave)](https://www.npmjs.com/package/aiwave)
-[![Models](https://img.shields.io/badge/model%20IDs-62-blue)](https://aiwave.live/models)
+[![Models](https://img.shields.io/badge/model%20IDs-59-blue)](https://aiwave.live/models)
 [![Video](https://img.shields.io/badge/video%20IDs-13-purple)](https://aiwave.live/models)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
